@@ -1,0 +1,12 @@
+{
+    "model": {
+		"type": "minecraft:model",
+		"model": "horizonsend:block/misc/dyeable_cube_opaque_bright",
+		"tints": [
+			{
+				"type": "minecraft:dye",
+				"default": -2136971968
+			}
+		]
+    }
+}
